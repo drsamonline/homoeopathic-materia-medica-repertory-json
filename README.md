@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="homoeopathic-materia-medica-repertory-json — Open-domain homoeopathic materia medica and repertory texts as app-ready JSON — 13 books (1840–1906), about 108,000 rubrics." width="100%">
+  <img src="assets/readme/card.svg" alt="homoeopathic-materia-medica-repertory-json: Open-domain homoeopathic materia medica and repertory texts as app-ready JSON - 13 books (1840 - 1906), about 108,000 rubrics." width="100%">
 </p>
 <!-- visual:end -->
 
